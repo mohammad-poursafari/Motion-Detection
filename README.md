@@ -5,13 +5,17 @@ A real-time motion detection application using OpenCV and Python.
 ## 🚀 Features
 
 · Real-time motion detection via webcam.
+
 · Highlights moving objects with green bounding boxes.
+
 · Shows a binary threshold view of detected motion.
+
 · Lightweight and requires no pre-trained model.
 
 ## 🛠️ Prerequisites
 
 · Python 3.8+
+
 · OpenCV
 
 ## 📦 Installation
